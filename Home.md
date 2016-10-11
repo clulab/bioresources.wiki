@@ -1,4 +1,4 @@
-Welcome to the bioresources wiki!
+Welcome to the Bioresources wiki!
 
 # Contents
 
