@@ -11,17 +11,17 @@
   * InterPro website: [http://www.ebi.ac.uk/interpro](http://www.ebi.ac.uk/interpro)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011)
 
-#### uniprot-subcellular-locations
+#### uniprot-subcellular-locations (Uniprot)
   * Uniprot website: [http://www.uniprot.org](http://www.uniprot.org)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005)
 
-#### GO-subcellular-locations
-  * XXX website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
+#### GO-subcellular-locations (Gene Ontology)
+  * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
 
-#### PubChem
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+#### PubChem (PubChem)
+  * PubChem website: [http://pubchem.ncbi.nlm.nih.gov/] (http://pubchem.ncbi.nlm.nih.gov/)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034)
 
 #### hms-drugs
   * XXX website: [] ()
@@ -32,8 +32,11 @@
   * MIRIAM registry: [] ()
 
 #### bio_process
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * This is a custom, hand-curated KB; created from GO and MeSH databases.
+  * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
+  * MeSH website: [http://id.nlm.nih.gov/mesh/] (http://id.nlm.nih.gov/mesh/)
+  * MIRIAM registry (GO): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
+  * MIRIAM registry (MeSH): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560)
 
 #### Species
   * XXX website: [] ()
