@@ -9,15 +9,15 @@
 
 #### ProteinFamilies (InterPro)
   * InterPro website: [http://www.ebi.ac.uk/interpro](http://www.ebi.ac.uk/interpro)
-  * MIRIAM registry: [] ()
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011)
 
 #### uniprot-subcellular-locations
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * Uniprot website: [http://www.uniprot.org](http://www.uniprot.org)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005)
 
 #### GO-subcellular-locations
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * XXX website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
 
 #### PubChem
   * XXX website: [] ()
