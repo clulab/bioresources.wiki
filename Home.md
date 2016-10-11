@@ -3,4 +3,4 @@ Welcome to the bioresources wiki!
 # Contents
 
 ## Resources
-- [Released datasets](https://github.com/clulab/reach/wiki/Datasets)
+- [KB notes and origins](https://github.com/clulab/bioresources/wiki/KBs)
