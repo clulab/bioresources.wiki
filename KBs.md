@@ -31,16 +31,16 @@
   * XXX website: [] ()
   * MIRIAM registry: [] ()
 
-#### bio_process
+#### bio_process (Custom: GO & MeSH)
   * This is a custom, hand-curated KB; created from GO and MeSH databases.
   * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
   * MeSH website: [http://id.nlm.nih.gov/mesh/] (http://id.nlm.nih.gov/mesh/)
   * MIRIAM registry (GO): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
   * MIRIAM registry (MeSH): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560)
 
-#### Species
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+#### Species (NCBI Taxonomy)
+  * XXX website: [http://www.ncbi.nlm.nih.gov/Taxonomy/] (http://www.ncbi.nlm.nih.gov/Taxonomy/)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006)
 
 #### Cellosaurus
   * XXX website: [] ()
