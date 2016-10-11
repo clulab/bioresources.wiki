@@ -17,21 +17,38 @@
   * CellOntology  =>  CellType
   * Uberon  =>  Organ
 
-## Origin Stories
-  * uniprot-proteins
-  * PFAM-families
-  * ProteinFamilies
-  * uniprot-subcellular-locations
-  * GO-subcellular-locations
-  * PubChem
-  * hms-drugs
-  * InterPro-protein-domains
-  * bio_process
-  * Species
-  * Cellosaurus
-  * atcc
-  * tissue-type
-  * CellOntology
-  * Uberon
+## KB Origin Stories
+#### uniprot-proteins
+  * Uniprot website: [http://www.uniprot.org](http://www.uniprot.org)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005)
+
+#### PFAM-families
+
+#### ProteinFamilies
+
+#### uniprot-subcellular-locations
+
+#### GO-subcellular-locations
+
+#### PubChem
+
+#### hms-drugs
+
+#### InterPro-protein-domains
+
+#### bio_process
+
+#### Species
+
+#### Cellosaurus
+
+#### atcc
+
+#### tissue-type
+
+#### CellOntology
+
+#### Uberon
+
 
 
