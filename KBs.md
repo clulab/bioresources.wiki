@@ -1,63 +1,68 @@
 ## Origin Stories
 #### uniprot-proteins (Uniprot)
-  * Uniprot website: [http://www.uniprot.org](http://www.uniprot.org)
+  * Uniprot URL: [http://www.uniprot.org](http://www.uniprot.org)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005)
 
 #### PFAM-families (PFAM)
-  * PFAM website: [http://pfam.xfam.org](http://pfam.xfam.org)
+  * PFAM URL: [http://pfam.xfam.org](http://pfam.xfam.org)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000028](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000028)
 
 #### ProteinFamilies (InterPro)
-  * InterPro website: [http://www.ebi.ac.uk/interpro](http://www.ebi.ac.uk/interpro)
+  * InterPro URL: [http://www.ebi.ac.uk/interpro](http://www.ebi.ac.uk/interpro)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011)
 
 #### uniprot-subcellular-locations (Uniprot)
-  * Uniprot website: [http://www.uniprot.org](http://www.uniprot.org)
+  * Uniprot URL: [http://www.uniprot.org](http://www.uniprot.org)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005](http://www.ebi.ac.uk/miriam/main/collections/MIR:00000005)
 
 #### GO-subcellular-locations (Gene Ontology)
-  * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
+  * GO URL: [http://amigo.geneontology.org] (http://amigo.geneontology.org)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
 
-#### PubChem
-  * PubChem website: [http://pubchem.ncbi.nlm.nih.gov/] (http://pubchem.ncbi.nlm.nih.gov/)
-  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034)
+#### PubChem (HMDB and ChEBI)
+  * ChEBI (small molecules) and HMDB (metabolites) entries mapped into PubChem IDs.
+  * ChEBI URL: [http://www.ebi.ac.uk/chebi] (http://www.ebi.ac.uk/chebi)
+  * HMDB URL: [] ()
+  * PubChem URL: [http://pubchem.ncbi.nlm.nih.gov] (http://pubchem.ncbi.nlm.nih.gov)
+  * MIRIAM registry (ChEBI): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002)
+  * MIRIAM registry (HMDB): [] ()
+  * MIRIAM registry (PubChem): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034)
 
 #### hms-drugs (HMS LINCS)
-  * XXX website: [http://lincs.hms.harvard.edu/db/sm] (http://lincs.hms.harvard.edu/db/sm)
+  * Uses PubChem IDs, as specified in the HMS LINCS Small Molecule database.
+  * HMS LINCS URL: [http://lincs.hms.harvard.edu/db/sm] (http://lincs.hms.harvard.edu/db/sm)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546)
 
 #### InterPro-protein-domains
-  * XXX website: [] ()
+  * XXX URL: [] ()
   * MIRIAM registry: [] ()
 
 #### bio_process (Custom: GO & MeSH)
   * This is a custom, hand-curated KB; created from GO and MeSH databases.
-  * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
-  * MeSH website: [http://id.nlm.nih.gov/mesh/] (http://id.nlm.nih.gov/mesh/)
+  * GO URL: [http://amigo.geneontology.org] (http://amigo.geneontology.org)
+  * MeSH URL: [http://id.nlm.nih.gov/mesh] (http://id.nlm.nih.gov/mesh)
   * MIRIAM registry (GO): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
   * MIRIAM registry (MeSH): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560)
 
 #### Species (NCBI Taxonomy)
-  * Taxonomy website: [http://www.ncbi.nlm.nih.gov/Taxonomy/] (http://www.ncbi.nlm.nih.gov/Taxonomy/)
+  * Taxonomy URL: [http://www.ncbi.nlm.nih.gov/Taxonomy] (http://www.ncbi.nlm.nih.gov/Taxonomy)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006)
 
 #### Cellosaurus
-  * Cellosaurus website: [http://web.expasy.org/cellosaurus/] (http://web.expasy.org/cellosaurus/)
+  * Cellosaurus URL: [http://web.expasy.org/cellosaurus] (http://web.expasy.org/cellosaurus)
 
 #### atcc
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * Manually curated KB of cell line entries from UAZ team  (Xia Wang, Enrique Noriega)
 
 #### tissue-type (Uniprot)
   * Uniprot Tissue List: [http://www.uniprot.org/docs/tisslist.txt] (http://www.uniprot.org/docs/tisslist.txt)
 
 #### CellOntology
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * CellOntology URL: [http://obofoundry.org/ontology/cl.html] (http://obofoundry.org/ontology/cl.html)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000110] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000110)
 
 #### Uberon
-  * Uberon website: [http://uberon.github.io] (http://uberon.github.io)
+  * Uberon URL: [http://uberon.github.io] (http://uberon.github.io)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000446] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000446)
 
 ## Misc Notes
