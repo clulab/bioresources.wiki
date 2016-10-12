@@ -19,13 +19,13 @@
   * GO website: [http://amigo.geneontology.org/] (http://amigo.geneontology.org/)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
 
-#### PubChem (PubChem)
+#### PubChem
   * PubChem website: [http://pubchem.ncbi.nlm.nih.gov/] (http://pubchem.ncbi.nlm.nih.gov/)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034)
 
-#### hms-drugs
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+#### hms-drugs (HMS LINCS)
+  * XXX website: [http://lincs.hms.harvard.edu/db/sm] (http://lincs.hms.harvard.edu/db/sm)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546)
 
 #### InterPro-protein-domains
   * XXX website: [] ()
@@ -39,28 +39,26 @@
   * MIRIAM registry (MeSH): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000560)
 
 #### Species (NCBI Taxonomy)
-  * XXX website: [http://www.ncbi.nlm.nih.gov/Taxonomy/] (http://www.ncbi.nlm.nih.gov/Taxonomy/)
+  * Taxonomy website: [http://www.ncbi.nlm.nih.gov/Taxonomy/] (http://www.ncbi.nlm.nih.gov/Taxonomy/)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006)
 
 #### Cellosaurus
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * Cellosaurus website: [http://web.expasy.org/cellosaurus/] (http://web.expasy.org/cellosaurus/)
 
 #### atcc
   * XXX website: [] ()
   * MIRIAM registry: [] ()
 
-#### tissue-type
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+#### tissue-type (Uniprot)
+  * Uniprot Tissue List: [http://www.uniprot.org/docs/tisslist.txt] (http://www.uniprot.org/docs/tisslist.txt)
 
 #### CellOntology
   * XXX website: [] ()
   * MIRIAM registry: [] ()
 
 #### Uberon
-  * XXX website: [] ()
-  * MIRIAM registry: [] ()
+  * Uberon website: [http://uberon.github.io] (http://uberon.github.io)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000446] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000446)
 
 ## Misc Notes
 1. Which KBs are used for NER identification is controlled by the [ner_kb.config file](https://github.com/clulab/bioresources/blob/master/ner_kb.config). This file also specifies the mapping of KBs to NER classes and the order in which KBs are searched, if an NER class uses more than a single KB.
