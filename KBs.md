@@ -22,10 +22,10 @@
 #### PubChem (HMDB and ChEBI)
   * ChEBI (small molecules) and HMDB (metabolites) entries mapped into PubChem IDs.
   * ChEBI URL: [http://www.ebi.ac.uk/chebi] (http://www.ebi.ac.uk/chebi)
-  * HMDB URL: [] ()
+  * HMDB URL: [http://www.hmdb.ca] (http://www.hmdb.ca)
   * PubChem URL: [http://pubchem.ncbi.nlm.nih.gov] (http://pubchem.ncbi.nlm.nih.gov)
   * MIRIAM registry (ChEBI): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002)
-  * MIRIAM registry (HMDB): [] ()
+  * MIRIAM registry (HMDB): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000051] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000051)
   * MIRIAM registry (PubChem): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000034)
 
 #### hms-drugs (HMS LINCS)
@@ -34,8 +34,8 @@
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000546)
 
 #### InterPro-protein-domains
-  * XXX URL: [] ()
-  * MIRIAM registry: [] ()
+  * InterPro URL: [https://www.ebi.ac.uk/interpro] (https://www.ebi.ac.uk/interpro)
+  * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011)
 
 #### bio_process (Custom: GO & MeSH)
   * This is a custom, hand-curated KB; created from GO and MeSH databases.
