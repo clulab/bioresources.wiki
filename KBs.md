@@ -35,7 +35,7 @@
   * Namespace: 'go'
 
 #### PubChem (HMDB and ChEBI)
-  * ChEBI (small molecules) and HMDB (metabolites) entries mapped into PubChem IDs.
+  * A KB containing ChEBI (small molecule) and HMDB (metabolite) entries mapped onto PubChem IDs.
   * ChEBI URL: [http://www.ebi.ac.uk/chebi] (http://www.ebi.ac.uk/chebi)
   * MIRIAM registry (ChEBI): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002)
   * ChEBI Namespace: 'chebi'
@@ -57,7 +57,7 @@
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000011)
 
 #### bio_process (Custom: GO & MeSH)
-  * This is a custom, hand-curated KB; created from GO and MeSH databases.
++ This is a custom, hand-curated KB; created from GO and MeSH databases.
   * GO URL: [http://amigo.geneontology.org] (http://amigo.geneontology.org)
   * MIRIAM registry (GO): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000022)
   * GO Namespace: 'go'
@@ -66,7 +66,7 @@
   * MeSH Namespace: 'mesh'
 
 #### Species (NCBI Taxonomy)
-  * Taxonomy URL: [http://www.ncbi.nlm.nih.gov/Taxonomy] (http://www.ncbi.nlm.nih.gov/Taxonomy)
+  * NCBI Taxonomy URL: [http://www.ncbi.nlm.nih.gov/Taxonomy] (http://www.ncbi.nlm.nih.gov/Taxonomy)
   * MIRIAM registry: [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000006)
   * Namespace: 'taxonomy'
 
