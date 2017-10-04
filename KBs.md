@@ -94,7 +94,7 @@
 
 ## Misc Notes
 1. Which KBs are used for NER identification is controlled by the [ner_kb.config file](https://github.com/clulab/bioresources/blob/master/ner_kb.config). This file also specifies the mapping of KBs to NER classes and the order in which KBs are searched, if an NER class uses more than a single KB.
-2. The current (12/10/2016) mapping from KB to NER class is:
+2. The current (10/4/2017) mapping from KB to NER class is:
   * BEcomplexes  =>  Gene_or_gene_product
   * uniprot-proteins  =>  Gene_or_gene_product
   * BEfamilies  =>  Family
