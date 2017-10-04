@@ -35,7 +35,7 @@
   * Namespace: 'go'
 
 #### PubChem (HMDB and ChEBI)
-  * A KB containing ChEBI (small molecule) and HMDB (metabolite) entries mapped onto PubChem IDs.
+  * A custom KB containing ChEBI (small molecule) and HMDB (metabolite) entries mapped onto PubChem IDs.
   * ChEBI URL: [http://www.ebi.ac.uk/chebi] (http://www.ebi.ac.uk/chebi)
   * MIRIAM registry (ChEBI): [http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002] (http://www.ebi.ac.uk/miriam/main/collections/MIR:00000002)
   * ChEBI Namespace: 'chebi'
